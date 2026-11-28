@@ -1,0 +1,402 @@
+[
+  {
+    "text": "Ask a family member what their favorite Thanksgiving dish is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite family tradition is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite holiday song is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite vacation destination is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite childhood game is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite dessert is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite breakfast food is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite family photo is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite holiday outfit is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite karaoke performance is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite pool activity is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite movie night is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite family celebration is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite favorite season is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite cooking experience is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite holiday decoration is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite weekend activity is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite family nickname is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite dream vacation is.",
+    "required": 1
+  },
+  {
+    "text": "Ask a family member what their favorite favorite snack is.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a Thanksgiving dish or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a family tradition or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a holiday song or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a vacation destination or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a childhood game or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a dessert or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a breakfast food or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a family photo or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a holiday outfit or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a karaoke performance or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a pool activity or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a movie night or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a family celebration or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a favorite season or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a cooking experience or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a holiday decoration or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a weekend activity or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a family nickname or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a dream vacation or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Get a family member to recommend a favorite snack or an idea related to it.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a Thanksgiving dish.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a family tradition.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a holiday song.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a vacation destination.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a childhood game.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a dessert.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a breakfast food.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a family photo.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a holiday outfit.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a karaoke performance.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a pool activity.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a movie night.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a family celebration.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a favorite season.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a cooking experience.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a holiday decoration.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a weekend activity.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a family nickname.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a dream vacation.",
+    "required": 1
+  },
+  {
+    "text": "Invite a family member to share a memory involving a favorite snack.",
+    "required": 1
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a Thanksgiving dish.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a family tradition.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a holiday song.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a vacation destination.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a childhood game.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a dessert.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a breakfast food.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a family photo.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a holiday outfit.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a karaoke performance.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a pool activity.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a movie night.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a family celebration.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a favorite season.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a cooking experience.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a holiday decoration.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a weekend activity.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a family nickname.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a dream vacation.",
+    "required": 2
+  },
+  {
+    "text": "Start a friendly conversation with two family members about a favorite snack.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a Thanksgiving dish more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a family tradition more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a holiday song more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a vacation destination more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a childhood game more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a dessert more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a breakfast food more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a family photo more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a holiday outfit more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a karaoke performance more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a pool activity more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a movie night more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a family celebration more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a favorite season more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a cooking experience more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a holiday decoration more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a weekend activity more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a family nickname more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a dream vacation more fun.",
+    "required": 2
+  },
+  {
+    "text": "Ask two family members how they would make a favorite snack more fun.",
+    "required": 2
+  }
+]
