@@ -1,402 +1,502 @@
 [
   {
-    "text": "Ask a family member what their favorite Thanksgiving dish is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite family tradition is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite holiday song is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite vacation destination is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite childhood game is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite dessert is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite breakfast food is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite family photo is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite holiday outfit is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite karaoke performance is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite pool activity is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite movie night is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite family celebration is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite favorite season is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite cooking experience is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite holiday decoration is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite weekend activity is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite family nickname is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite dream vacation is.",
-    "required": 1
-  },
-  {
-    "text": "Ask a family member what their favorite favorite snack is.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a Thanksgiving dish or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a family tradition or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a holiday song or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a vacation destination or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a childhood game or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a dessert or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a breakfast food or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a family photo or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a holiday outfit or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a karaoke performance or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a pool activity or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a movie night or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a family celebration or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a favorite season or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a cooking experience or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a holiday decoration or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a weekend activity or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a family nickname or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a dream vacation or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Get a family member to recommend a favorite snack or an idea related to it.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a Thanksgiving dish.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a family tradition.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a holiday song.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a vacation destination.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a childhood game.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a dessert.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a breakfast food.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a family photo.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a holiday outfit.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a karaoke performance.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a pool activity.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a movie night.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a family celebration.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a favorite season.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a cooking experience.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a holiday decoration.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a weekend activity.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a family nickname.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a dream vacation.",
-    "required": 1
-  },
-  {
-    "text": "Invite a family member to share a memory involving a favorite snack.",
-    "required": 1
-  },
-  {
-    "text": "Start a friendly conversation with two family members about a Thanksgiving dish.",
+    "title": "Missing Turkey",
+    "text": "Recruit two people to search for an imaginary missing turkey. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a family tradition.",
+    "title": "Secret Handshake",
+    "text": "Teach three people an invented handshake. Keep your assignment secret; participation must be voluntary.",
+    "required": 3
+  },
+  {
+    "title": "Villa Manager",
+    "text": "Get someone to introduce you as the villa manager. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Human Echo",
+    "text": "Get two people to repeat your invented catchphrase. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a holiday song.",
+    "title": "Paparazzi",
+    "text": "Get three people to pose for an imaginary magazine cover. Keep your assignment secret; participation must be voluntary.",
+    "required": 3
+  },
+  {
+    "title": "Food Critic",
+    "text": "Get someone to deliver a dramatic pretend restaurant review. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Tiny Boss",
+    "text": "Get someone to call you Chef and follow three pretend kitchen instructions. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Bodyguard",
+    "text": "Recruit someone as your pretend bodyguard for five minutes. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Breaking News",
+    "text": "Interview someone as a reporter covering a silly villa event. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Hype Squad",
+    "text": "Get three people to chant a family member’s name. Keep your assignment secret; participation must be voluntary.",
+    "required": 3
+  },
+  {
+    "title": "Movie Director",
+    "text": "Get two people to act out a dramatic movie scene. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a vacation destination.",
+    "title": "Backup Singer",
+    "text": "Get someone to sing backup for a song. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Seat Swap",
+    "text": "Persuade two people to voluntarily swap seats. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a childhood game.",
+    "title": "Award Season",
+    "text": "Get two people to nominate you for a ridiculous invented award. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a dessert.",
+    "title": "Royal Entrance",
+    "text": "Get someone to announce your arrival like royalty. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Freeze Frame",
+    "text": "Get two people to freeze in silly poses together. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a breakfast food.",
+    "title": "Weather Channel",
+    "text": "Get someone to give a pretend weather report from Bali. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Talent Scout",
+    "text": "Recruit two people for an imaginary talent agency. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a family photo.",
+    "title": "Turkey Walk",
+    "text": "Get someone to demonstrate their funniest turkey walk. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Fashion Police",
+    "text": "Get someone to invent a name for your outfit. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Commercial Break",
+    "text": "Get two people to act in a pretend commercial for cornbread. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a holiday outfit.",
+    "title": "Lost Tourist",
+    "text": "Get someone to give you a pretend tour of the villa. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Dance Captain",
+    "text": "Get two people to follow your three-move dance routine. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a karaoke performance.",
+    "title": "Royal Toast",
+    "text": "Get someone to make a toast to mashed potatoes. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Invisible Pet",
+    "text": "Get someone to name your imaginary pet turkey. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Courtroom",
+    "text": "Get two people to act as judge and lawyer in a pretend pie dispute. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a pool activity.",
+    "title": "Time Traveler",
+    "text": "Get someone to pretend they arrived from the year 3000. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Album Cover",
+    "text": "Get two people to pose for a fictional band album cover. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a movie night.",
+    "title": "Mascot Maker",
+    "text": "Get someone to invent a family mascot and its slogan. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Restaurant Host",
+    "text": "Get someone to welcome you to dinner in character. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Pool Reporter",
+    "text": "Get someone to narrate a pretend pool competition. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Sound Effects",
+    "text": "Get someone to provide sound effects for your short story. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Robot Mode",
+    "text": "Get two people to speak like robots for one exchange. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a family celebration.",
+    "title": "Magic Show",
+    "text": "Get someone to perform a pretend magic trick. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Chef Battle",
+    "text": "Get two people to present imaginary signature dishes. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a favorite season.",
+    "title": "Museum Guide",
+    "text": "Get someone to describe an ordinary object as a priceless artifact. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Fashion Runway",
+    "text": "Get two people to do a pretend runway walk. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a cooking experience.",
+    "title": "Sports Desk",
+    "text": "Get someone to commentate your walk across the room. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Family Anthem",
+    "text": "Get two people to invent a two-line family anthem with you. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a holiday decoration.",
+    "title": "Detective Duo",
+    "text": "Get someone to help solve the imaginary mystery of a missing spoon. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Superhero HQ",
+    "text": "Get two people to invent superhero names and poses. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a weekend activity.",
+    "title": "VIP Pass",
+    "text": "Get someone to pretend to check your VIP credentials. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Silly Statue",
+    "text": "Get someone to pose as a statue while you narrate its history. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Tour Bus",
+    "text": "Get two people to join your imaginary tour bus. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a family nickname.",
+    "title": "Pie Debate",
+    "text": "Get two people to debate which pie deserves a crown. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a dream vacation.",
+    "title": "Alien Visitor",
+    "text": "Get someone to explain Thanksgiving to you as a pretend alien. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Game Show",
+    "text": "Get two people to compete in a three-question silly trivia round. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Start a friendly conversation with two family members about a favorite snack.",
+    "title": "Photo Booth",
+    "text": "Get two people to make matching funny faces for a photo pose. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a Thanksgiving dish more fun.",
+    "title": "Secret Agent",
+    "text": "Get someone to invent a spy alias for you. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Parade Leader",
+    "text": "Get two people to follow a short pretend parade. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a family tradition more fun.",
+    "title": "Radio DJ",
+    "text": "Get someone to introduce a song in a radio announcer voice. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Restaurant Jingle",
+    "text": "Get someone to invent a jingle for mac and cheese. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Compliment Chain",
+    "text": "Get two people to exchange genuine compliments. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a holiday song more fun.",
+    "title": "Family Flag",
+    "text": "Get two people to invent a family flag design together. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a vacation destination more fun.",
+    "title": "Pretend Auction",
+    "text": "Get someone to auction an imaginary golden biscuit. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Dance Off",
+    "text": "Get two people to perform a friendly dance battle. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a childhood game more fun.",
+    "title": "Movie Trailer",
+    "text": "Get someone to narrate a dramatic trailer about dinner. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Island Mayor",
+    "text": "Get someone to give a pretend campaign speech for island mayor. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Mystery Menu",
+    "text": "Get someone to invent a fictional dish and describe it. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Talk Show",
+    "text": "Get two people to join a pretend talk show as host and guest. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a dessert more fun.",
+    "title": "Synchronized Crew",
+    "text": "Get two people to perform the same emote at the same time. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a breakfast food more fun.",
+    "title": "Family Motto",
+    "text": "Get two people to agree on a silly family motto. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a family photo more fun.",
+    "title": "Pretend Concierge",
+    "text": "Get someone to recommend three imaginary villa amenities. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "News Anchor",
+    "text": "Get someone to announce that dessert has won an election. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Mini Musical",
+    "text": "Get someone to sing a line about dinner instead of saying it. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Island Orchestra",
+    "text": "Get two people to imitate different musical instruments. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a holiday outfit more fun.",
+    "title": "Award Presenter",
+    "text": "Get someone to present an imaginary trophy to another person. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a karaoke performance more fun.",
+    "title": "Story Relay",
+    "text": "Get two people to each add a sentence to a silly story. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a pool activity more fun.",
+    "title": "Invisible Suitcase",
+    "text": "Get someone to guess three things in your imaginary suitcase. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Royal Wave",
+    "text": "Get two people to practice a royal wave with you. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a movie night more fun.",
+    "title": "Pretend Lifeguard",
+    "text": "Get someone to announce a funny fictional pool rule. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Cartoon Voice",
+    "text": "Get someone to invent a voice for a talking potato. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Family Band",
+    "text": "Get two people to choose roles in an imaginary band. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a family celebration more fun.",
+    "title": "Dessert Detective",
+    "text": "Get someone to invent a clue about a missing imaginary pie. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Island Postcard",
+    "text": "Get someone to dictate a funny pretend postcard from Bali. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Reverse Interview",
+    "text": "Get someone to interview you as a famous turkey expert. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Magic Password",
+    "text": "Get two people to invent a silly password for the dinner table. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a favorite season more fun.",
+    "title": "Kitchen Countdown",
+    "text": "Get someone to count down dramatically to an imaginary dish reveal. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Pretend Passport",
+    "text": "Get someone to invent a fictional island stamp for you. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Team Logo",
+    "text": "Get two people to describe a logo for an imaginary dinner team. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a cooking experience more fun.",
+    "title": "Comedy Duo",
+    "text": "Get someone to exchange two silly knock-knock jokes with you. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Family Forecast",
+    "text": "Get someone to predict three funny fictional events for the evening. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Victory Lap",
+    "text": "Get two people to celebrate an imaginary championship with you. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a holiday decoration more fun.",
+    "title": "Movie Casting",
+    "text": "Get two people to choose roles in a fictional Thanksgiving movie. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a weekend activity more fun.",
+    "title": "Island Language",
+    "text": "Get someone to invent a greeting and teach it to you. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Pretend Delivery",
+    "text": "Get someone to accept an imaginary delivery of 100 biscuits. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Chef Signature",
+    "text": "Get someone to invent a chef autograph or signature phrase. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Dinner Countdown",
+    "text": "Get two people to join a dramatic countdown from five. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a family nickname more fun.",
+    "title": "Family Statue",
+    "text": "Get two people to create a group pose representing Thanksgiving. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a dream vacation more fun.",
+    "title": "Silly Dictionary",
+    "text": "Get someone to invent a word and explain its meaning. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Island Anthem",
+    "text": "Get someone to hum a fictional island theme tune. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Pretend Reception",
+    "text": "Get someone to announce a fictional hotel room upgrade. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Dessert Crown",
+    "text": "Get two people to agree on a royal title for a dessert. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   },
   {
-    "text": "Ask two family members how they would make a favorite snack more fun.",
+    "title": "Comedy Weather",
+    "text": "Get someone to forecast a rainstorm of gravy. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Invisible Microphone",
+    "text": "Get someone to accept an imaginary microphone and make an announcement. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Family Comic",
+    "text": "Get two people to invent a three-panel comic plot. Keep your assignment secret; participation must be voluntary.",
+    "required": 2
+  },
+  {
+    "title": "Secret Signal",
+    "text": "Get two people to agree on a silly gesture for saying hello. Keep your assignment secret; participation must be voluntary.",
+    "required": 2
+  },
+  {
+    "title": "Pretend Documentary",
+    "text": "Get someone to narrate a harmless everyday activity as a nature documentary. Keep your assignment secret; participation must be voluntary.",
+    "required": 1
+  },
+  {
+    "title": "Island Olympics",
+    "text": "Get two people to invent and demonstrate a safe pretend Olympic event. Keep your assignment secret; participation must be voluntary.",
+    "required": 2
+  },
+  {
+    "title": "Closing Credits",
+    "text": "Get two people to invent funny movie-credit titles for themselves. Keep your assignment secret; participation must be voluntary.",
     "required": 2
   }
 ]
